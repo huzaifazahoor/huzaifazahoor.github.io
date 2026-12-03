@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{% assign words = content | number_of_words %}
+{% assign read_minutes = words | divided_by: 200 | plus: 1 %}
+
+<article class="section post" aria-labelledby="post-title">
+    <div class="section-inner post-inner">
+
+        <header class="post-header">
+            <a href="/blog/" class="post-back">&larr; All posts</a>
+            {% if page.tag %}<span class="section-tag">{{ page.tag }}</span>{% endif %}
+            <h1 id="post-title" class="post-title">{{ page.h1 | default: page.title }}</h1>
+            {% if page.description %}<p class="post-lead">{{ page.description }}</p>{% endif %}
+            <div class="post-meta">
+                <img src="/images/profile.webp" alt="Huzaifa Zahoor" class="post-meta-photo" width="40" height="40" />
+                <div class="post-meta-text">
+                    <a href="/#about" class="post-meta-name">Huzaifa Zahoor</a>
+                    <span class="post-meta-sub">
+                        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>
+                        {% if page.last_modified_at %} · Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%b %-d, %Y" }}</time>{% endif %}
+                        · {{ read_minutes }} min read
+                    </span>
+                </div>
+            </div>
+        </header>
+
+        <div class="post-body">
+            {{ content }}
+        </div>
+
+        <aside class="post-author">
+            <img src="/images/profile.webp" alt="Huzaifa Zahoor" class="post-author-photo" width="72" height="72" loading="lazy" />
+            <div>
+                <span class="post-author-label">Written by</span>
+                <a href="/#about" class="post-author-name">Huzaifa Zahoor</a>
+                <p class="post-author-bio">Stock market software developer from Islamabad, Pakistan. 6 years building stock screeners, trading bots, stock alerts and AI research tools. 60+ products shipped for clients in the US, UK, Canada, Australia and Saudi Arabia.</p>
+            </div>
+        </aside>
+
+        <div class="post-cta">
+            <h2 class="post-cta-title">Need this built for you?</h2>
+            <p class="post-cta-text">Tell me your exchange, strategy and data source. I reply within 24 hours.</p>
+            <div class="hero-actions">
+                <a href="/#contact" class="btn-primary">Start a Project</a>
+                <a href="/blog/" class="btn-secondary post-cta-secondary">More Posts</a>
+            </div>
+        </div>
+
+    </div>
+</article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.h1 | default: page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  "image": "https://huzaifazahoor.online{{ page.og_image | default: '/images/profile.webp' }}",
+  "url": "https://huzaifazahoor.online{{ page.url }}",
+  "mainEntityOfPage": "https://huzaifazahoor.online{{ page.url }}",
+  "wordCount": {{ words }},
+  "author": { "@id": "https://huzaifazahoor.online/#person", "name": "Huzaifa Zahoor" },
+  "publisher": { "@id": "https://huzaifazahoor.online/#person" }
+}
+</script>

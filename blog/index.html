@@ -1,0 +1,42 @@
+---
+layout: default
+title: "Blog | Huzaifa Zahoor, Stock Market Software Developer"
+description: "Notes from 6 years of building stock screeners, trading bots, stock alerts and market data pipelines. Real projects, real numbers, plain English."
+permalink: /blog/
+schema: >
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Huzaifa Zahoor Blog",
+    "url": "https://huzaifazahoor.online/blog/",
+    "author": { "@id": "https://huzaifazahoor.online/#person" }
+  }
+---
+
+<section class="section" aria-labelledby="blog-heading">
+    <div class="section-inner">
+        <div class="section-header">
+            <span class="section-tag">Blog</span>
+            <h1 id="blog-heading" class="section-title">Notes from building stock market software</h1>
+            <p class="section-desc">What I learned shipping 60+ screeners, trading bots and data pipelines. Real projects, real numbers, no fluff.</p>
+        </div>
+
+        {% if site.posts.size > 0 %}
+        <div class="blog-list">
+            {% for post in site.posts %}
+            <a href="{{ post.url }}" class="blog-card">
+                <div class="blog-card-top">
+                    {% if post.tag %}<span class="blog-card-tag">{{ post.tag }}</span>{% endif %}
+                    <time class="blog-card-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+                </div>
+                <h2 class="blog-card-title">{{ post.h1 | default: post.title }}</h2>
+                <p class="blog-card-desc">{{ post.description | default: post.excerpt | strip_html | truncate: 170 }}</p>
+                <span class="blog-card-link">Read post &rarr;</span>
+            </a>
+            {% endfor %}
+        </div>
+        {% else %}
+        <p class="blog-empty">First post is on the way.</p>
+        {% endif %}
+    </div>
+</section>

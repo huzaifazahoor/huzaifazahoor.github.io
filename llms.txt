@@ -1,4 +1,4 @@
-# Huzaifa Zahoor — Stock Market Developer & Data Engineer
+# Huzaifa Zahoor — Stock Market Software Developer & Data Engineer
 
 > Huzaifa Zahoor builds stock market software: screeners, scanners, trading bots, alerts, AI research tools, and ETL data pipelines. 60+ products shipped for clients in the US, UK, Canada, Australia, and Saudi Arabia. Former founding engineer at Meyka AI, which he built from scratch to 800K peak monthly page views with zero ad spend. 5-star rated on Upwork and Fiverr with a 100% success rate. 6 years building stock market software.
 
@@ -39,4 +39,4 @@
 
 ## Work With Me
 
-- [Hire a Stock Market Developer](https://huzaifazahoor.online/hire-stock-market-developer/): How to work with Huzaifa and what to expect.
+- [Hire a Stock Market Software Developer](https://huzaifazahoor.online/hire-stock-market-developer/): How to work with Huzaifa and what to expect.

@@ -1,13 +1,32 @@
 url: "https://huzaifazahoor.online"
-title: "Huzaifa Zahoor — Stock Market Developer"
+title: "Huzaifa Zahoor, Stock Market Software Developer"
 
-# Auto-generates sitemap.xml on every build. Delete your manual sitemap.xml.
-# Works out of the box on GitHub Pages.
 plugins:
   - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  path: /blog/feed.xml
 
 defaults:
   - scope:
       path: ""
     values:
       layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title/
+
+author:
+  name: Huzaifa Zahoor
+  url: https://huzaifazahoor.online
+description: "Stock market software developer. I build stock screeners, trading bots, stock alerts and market data pipelines."
+
+exclude:
+  - tailwindcss-windows-x64.exe
+  - tailwind.config.js
+  - input.css
+  - README.md

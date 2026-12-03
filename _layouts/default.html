@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- SEO Meta: values come from each page's front matter, with fallbacks -->
-    <title>{% if page.title %}{{ page.title }}{% else %}Huzaifa Zahoor — Stock Market Developer & Data Engineer{% endif
+    <title>{% if page.title %}{{ page.title }}{% else %}Huzaifa Zahoor — Stock Market Software Developer & Data Engineer{% endif
         %}</title>
     <meta name="description"
         content="{% if page.description %}{{ page.description }}{% else %}Huzaifa Zahoor builds stock screeners, trading tools, ETL pipelines, and AI-powered fintech products. 60+ MVPs shipped for clients worldwide.{% endif %}" />
@@ -15,12 +15,14 @@
     <meta name="author" content="Huzaifa Zahoor" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://huzaifazahoor.online{{ page.url | replace: 'index.html', '' }}" />
+    {% feed_meta %}
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type"
+        content="{% if page.layout == 'post' %}article{% else %}website{% endif %}" />
     <meta property="og:url" content="https://huzaifazahoor.online{{ page.url | replace: 'index.html', '' }}" />
     <meta property="og:title"
-        content="{% if page.title %}{{ page.title }}{% else %}Huzaifa Zahoor — Stock Market Developer{% endif %}" />
+        content="{% if page.title %}{{ page.title }}{% else %}Huzaifa Zahoor — Stock Market Software Developer{% endif %}" />
     <meta property="og:description"
         content="{% if page.description %}{{ page.description }}{% else %}I build stock screeners, trading bots, and fintech tools. 60+ MVPs shipped.{% endif %}" />
     <meta property="og:image"
@@ -29,7 +31,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title"
-        content="{% if page.title %}{{ page.title }}{% else %}Huzaifa Zahoor — Stock Market Developer{% endif %}" />
+        content="{% if page.title %}{{ page.title }}{% else %}Huzaifa Zahoor — Stock Market Software Developer{% endif %}" />
     <meta name="twitter:description"
         content="{% if page.description %}{{ page.description }}{% else %}I build stock screeners, trading bots, and fintech tools.{% endif %}" />
     <meta name="twitter:image"
@@ -74,6 +76,7 @@
                 <a href="/#builds" class="nav-link">Builds</a>
                 <a href="/#about" class="nav-link">About</a>
                 <a href="/#reviews" class="nav-link">Reviews</a>
+                <a href="/blog/" class="nav-link">Blog</a>
                 <a href="/#summary" class="nav-link">Summary</a>
                 <button class="nav-link copy-md-btn" type="button">Copy as MD</button>
                 <a href="/#contact" class="nav-cta">Hire Me</a>
@@ -88,6 +91,7 @@
             <a href="/#builds" class="mobile-link">Builds</a>
             <a href="/#about" class="mobile-link">About</a>
             <a href="/#reviews" class="mobile-link">Reviews</a>
+            <a href="/blog/" class="mobile-link">Blog</a>
             <a href="/#summary" class="mobile-link">Summary</a>
             <button class="mobile-link copy-md-btn" type="button">Copy as MD</button>
             <a href="/#contact" class="mobile-link mobile-cta">Hire Me</a>
@@ -102,7 +106,7 @@
     <footer class="site-footer" role="contentinfo">
         <div class="footer-inner">
             <span class="footer-logo">HZ<span class="dot">.</span></span>
-            <p class="footer-copy">© <span id="year"></span> Huzaifa Zahoor. Stock Market Developer based in Islamabad,
+            <p class="footer-copy">© <span id="year"></span> Huzaifa Zahoor. Stock Market Software Developer based in Islamabad,
                 Pakistan.</p>
             <div class="footer-links">
                 <a href="https://www.linkedin.com/in/huzaifazahoor" target="_blank" rel="noopener"
@@ -129,7 +133,8 @@
             </div>
             <div class="footer-col">
                 <span class="footer-col-title">Work With Me</span>
-                <a href="/hire-stock-market-developer/">Hire a Stock Market Developer</a>
+                <a href="/blog/">Blog</a>
+                <a href="/hire-stock-market-software-developer/">Hire a Stock Market Software Developer</a>
                 <a href="/#portfolio">Portfolio</a>
                 <a href="/#reviews">Reviews</a>
                 <a href="/#contact">Contact</a>
