@@ -24,6 +24,11 @@
 - [Bravo Scan — US Market Screener](https://bravo-scan.com): US market screener with technical indicators, custom filters, and market insights.
 - Real-Time Options Screener: Private screener tracking 1,300+ stocks with ATR, spread, open interest, and relative volume filters. Updates every 15 minutes.
 
+## Blog
+
+- [How I Build Stock Alert Systems for Discord, WhatsApp and Telegram](https://huzaifazahoor.online/blog/stock-alert-systems-discord-whatsapp-telegram/): How to build stock alerts that fire on time, never send duplicates, and match TradingView, with real numbers from client projects.
+- [How I Build Financial Data Pipelines for Stock Market Apps](https://huzaifazahoor.online/blog/financial-data-pipelines-for-stock-market-apps/): Stock splits, earnings refreshes, ADR currency bugs, slow pulls and silent failures in stock market data pipelines.
+
 ## Case Studies
 
 - [Real-Time Options Screener](https://huzaifazahoor.online/case-study/larry-jones-options-screener/): Options screener tracking 1,300+ stocks, refreshed every 15 minutes.
