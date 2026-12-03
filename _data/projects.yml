@@ -1,6 +1,6 @@
 - id: meyka
   title: "Meyka — AI Stock Research Platform"
-  desc: "AI stock research platform covering 60,000+ stocks and cryptos across 10 markets. I built it from the first line of code to 800K peak monthly users."
+  desc: "AI stock research platform covering 60,000+ stocks and cryptos across 10 markets. I built it from the first line of code to 800K peak monthly page views."
   image: "portfolio_images/about_meyka.webp"
   link: "https://meyka.com/"
   follow: true
