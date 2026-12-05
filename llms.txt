@@ -26,6 +26,7 @@
 
 ## Blog
 
+- [How I Build Custom Stock Screeners (and When Pine Script Isn't Enough)](https://huzaifazahoor.online/blog/how-to-build-a-custom-stock-screener/): Finding data with no API, indicators that match pro platforms, fast refreshes, safe custom formulas, low running costs, and Pine Script vs a custom screener.
 - [How I Build Stock Alert Systems for Discord, WhatsApp and Telegram](https://huzaifazahoor.online/blog/stock-alert-systems-discord-whatsapp-telegram/): How to build stock alerts that fire on time, never send duplicates, and match TradingView, with real numbers from client projects.
 - [How I Build Financial Data Pipelines for Stock Market Apps](https://huzaifazahoor.online/blog/financial-data-pipelines-for-stock-market-apps/): Stock splits, earnings refreshes, ADR currency bugs, slow pulls and silent failures in stock market data pipelines.
 
