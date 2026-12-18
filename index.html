@@ -551,24 +551,24 @@ schema: >
                     <label class="form-label">Budget Range <span aria-hidden="true">*</span></label>
                     <div class="budget-slider-wrap">
                         <div class="budget-display">
-                            <span class="budget-val" id="budget-min-display">$5,000</span>
-                            <span class="budget-val" id="budget-max-display">$1,000,000</span>
+                            <span class="budget-val" id="budget-min-display">$1,000</span>
+                            <span class="budget-val" id="budget-max-display">$100,000+</span>
                         </div>
                         <div class="slider-track-outer">
                             <div class="slider-track-fill" id="slider-fill"></div>
                             <div class="slider-thumb" id="thumb-min" tabindex="0" role="slider"
-                                aria-label="Minimum budget" aria-valuemin="5000" aria-valuemax="1000000"
-                                aria-valuenow="5000"></div>
+                                aria-label="Minimum budget" aria-valuemin="1000" aria-valuemax="100000"
+                                aria-valuenow="1000"></div>
                             <div class="slider-thumb slider-thumb--max" id="thumb-max" tabindex="0" role="slider"
-                                aria-label="Maximum budget" aria-valuemin="5000" aria-valuemax="1000000"
-                                aria-valuenow="1000000"></div>
+                                aria-label="Maximum budget" aria-valuemin="1000" aria-valuemax="100000"
+                                aria-valuenow="100000"></div>
                         </div>
                         <div class="slider-limits">
-                            <span>$5,000</span>
-                            <span>$1,000,000</span>
+                            <span>$1,000</span>
+                            <span>$100,000+</span>
                         </div>
                     </div>
-                    <input type="hidden" id="budget" name="budget" value="5000-1000000" />
+                    <input type="hidden" id="budget" name="budget" value="1000-100000" />
                 </div>
                 <div class="form-group">
                     <label for="description" class="form-label">Project Description <span

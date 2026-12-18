@@ -9,16 +9,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (!track || !fill || !thumbMin || !thumbMax) return;
 
-    const MIN = 5000;
-    const MAX = 1000000;
-    const STEP = 5000;
-    const GAP = 5000;
+    const MIN = 1000;
+    const MAX = 100000;
+    const STEP = 1000;
+    const GAP = 1000;
 
     let minVal = MIN;
     let maxVal = MAX;
 
     function fmt(v) {
-        return v >= 1000000 ? '$1,000,000' : '$' + v.toLocaleString();
+        return v >= 100000 ? '$100,000+' : '$' + v.toLocaleString();
     }
 
     function pct(v) {

@@ -1962,3 +1962,29 @@ footer {
 .faq-item .about-para {
     margin-bottom: 0;
 }
+
+.price-hub-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+}
+
+.price-hub-public {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.price-hub-link {
+    margin-top: auto;
+    font-weight: 600;
+    color: var(--green-mid);
+}
+
+.price-table--hub td:nth-child(3) {
+    font-weight: 600;
+    color: var(--navy);
+    white-space: nowrap;
+}

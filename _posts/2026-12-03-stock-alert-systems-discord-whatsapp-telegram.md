@@ -111,6 +111,6 @@ Yes. I've built signal generators with buy and warning signals, an EMA and SMA c
 
 ## Need an alert system built?
 
-I build [trading bots and stock alert systems](/trading-bot-development/) for traders, trading communities and fintech teams. Tell me your exchange, your data source, your rules and where you want the alerts, and I'll tell you how I'd build it.
+I build [stock alert systems](/stock-alert-system-development/) and [trading bots](/trading-bot-development/) for traders, trading communities and fintech teams. Tell me your exchange, your data source, your rules and where you want the alerts, and I'll tell you how I'd build it.
 
 If your alerts also need clean data behind them, read [how I build financial data pipelines for stock market apps](/blog/financial-data-pipelines-for-stock-market-apps/).
