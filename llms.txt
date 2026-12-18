@@ -16,6 +16,10 @@
 - [AI Fintech Chatbots](https://huzaifazahoor.online/ai-fintech-chatbot-development/): Stock research chatbots and sentiment tools built with GPT, Claude, and Gemini.
 - [Financial Data Pipelines](https://huzaifazahoor.online/financial-data-pipelines/): ETL pipelines using Apache Airflow, AWS Glue, and Lambda.
 
+## Pricing
+
+- [Stock Screener Cost](https://huzaifazahoor.online/pricing/stock-screener-cost/): Private stock screeners start at $2,000 (most land around $2,500). Public screener platforms with user accounts and paid plans start at $10,000. Hosting and data are paid monthly and are separate. Fiverr and Upwork gigs are smaller fixed jobs at marketplace prices.
+
 ## Top Projects
 
 - [Meyka — AI Stock Research Platform](https://meyka.com/): AI stock research platform covering 60,000+ stocks and cryptos across 10 markets. Built from scratch as founding engineer, reaching 800K peak monthly page views.
