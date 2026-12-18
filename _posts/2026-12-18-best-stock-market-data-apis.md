@@ -17,7 +17,7 @@ Here are the APIs I've used across 60+ stock market projects, and how I pick bet
 
 | API | Best for | Free plan | Paid from | My experience |
 |---|---|---|---|---|
-| Financial Modeling Prep | US fundamentals and screeners | 250 calls a day | $29/month | My first pick for US screeners |
+| Financial Modeling Prep | US fundamentals and screeners | 250 calls a day | $29/month (20% off with my code) | My first pick for US screeners |
 | Twelve Data | Global markets and backup | 800 credits a day | $29/month | Saudi Exchange project, and backup API |
 | EODHD | Deep end-of-day history, worldwide | 20 calls a day | $19.99/month | Used it in past projects |
 | Alpha Vantage | Prototypes and indicators | 25 requests a day | $49.99/month | Tested it, not my first pick |
@@ -45,6 +45,10 @@ FMP is my first pick for US screeners. It has prices, financial statements, earn
 The free plan gives you 250 calls a day. Paid personal plans are $29, $69 and $139 a month, and cheaper with yearly billing.
 
 The catch is that the cheaper plans focus on US markets. If you need global coverage, you need the top plan.
+
+**Get 20% off FMP.** Use <a href="https://site.financialmodelingprep.com/pricing-plans?couponCode=huzaifa" rel="sponsored noopener" target="_blank">my FMP coupon link</a> (code: huzaifa) for 20% off personal plans. The discount is for personal use only, not business plans.
+
+I'm an FMP affiliate, so I may earn a commission if you buy through that link. I recommended FMP to clients long before I had a code, because most of my projects end up using it.
 
 ## Twelve Data
 
