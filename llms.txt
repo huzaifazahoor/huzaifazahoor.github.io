@@ -56,6 +56,7 @@ Fiverr and Upwork gigs are smaller fixed jobs at marketplace prices. Custom work
 
 ## Blog
 
+- [What I Learned Forecasting 60,000 Stocks Every Week With Prophet](https://huzaifazahoor.online/blog/stock-price-forecasting-with-prophet/): How weekly Prophet forecasts ran for about 60,000 stocks at Meyka: history windows, settings by price, guardrails and compute planning.
 - [Best Stock Market Data APIs: What I Actually Use After 6 Years](https://huzaifazahoor.online/blog/best-stock-market-data-apis/): FMP, Twelve Data, EODHD, Alpha Vantage, Massive (Polygon.io) and Yahoo Finance compared from real client projects, with free limits and prices checked in December 2026.
 - [How to Hire a Stock Market Developer: 7 Questions to Ask First](https://huzaifazahoor.online/blog/how-to-hire-a-stock-market-developer/): Questions to ask before hiring a developer for a stock screener, trading bot, or alert system, with red flags.
 - [How I Build Custom Stock Screeners](https://huzaifazahoor.online/blog/how-to-build-a-custom-stock-screener/): Finding data with no API, indicators that match TradingView, fast refreshes, safe custom formulas, and low running costs.
